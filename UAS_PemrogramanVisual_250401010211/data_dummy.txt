@@ -1,0 +1,8 @@
+B001,Laptop Asus ROG,15000000,5
+B002,Mouse Logitech,150000,25
+K001,Keyboard Mechanical,350000,0
+M001,Monitor Samsung 24inch,2100000,8
+H001,Headset Gaming,450000,12
+C001,Kabel HDMI 2M,45000,3
+P001,Printer Epson L3210,2300000,0
+F001,Flashdisk Sandisk 32GB,65000,50
